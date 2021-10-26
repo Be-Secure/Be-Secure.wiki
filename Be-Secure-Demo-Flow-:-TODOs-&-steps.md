@@ -33,6 +33,8 @@
 
 ![demo flow](./demo_flow.png)
 
+`Steps 1.1 - 1.3 are done for 15 projects. `
+
 ## 1.4.  List BeSman environments
 
 * We will list out the available BeSman environments for the selected project. 
