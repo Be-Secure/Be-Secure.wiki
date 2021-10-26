@@ -1,7 +1,3 @@
-# Be-Secure Demo Flow
-
-
-
 # Variable List
 
 | Description                                                                                                                                                   | Host env var                     | Ansible var name             | BeSman script vars                   | Type                  | Default                                        |
