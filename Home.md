@@ -2,13 +2,13 @@
 
 ![demo flow](./demo_flow.png)
 
-> ## [1.]((https://github.com/Be-Secure/Be-Secure/wiki/1.Discover-phase)) Discovery 
+> ## [1.](https://github.com/Be-Secure/Be-Secure/wiki/1.Discover-phase) Discovery 
 > ### [1.1](https://github.com/Be-Secure/Be-Secure/wiki/1.Discover-phase#11-launch-beslighthouse) Launch BeSLighthouse
-> ### [1.2](https://github.com/Be-Secure/Be-Secure/wiki/1.Discover-phase#12-launch-beslighthouse) Click on Launch to show CVE visualization
-> ### [1.3](https://github.com/Be-Secure/Be-Secure/wiki/1.Discover-phase#13-launch-beslighthouse) Display CVEs with Vulnerability classifier
-> ### [1.4](https://github.com/Be-Secure/Be-Secure/wiki/1.Discover-phase#14-launch-beslighthouse) List BeSman environments
-> ## 2. Red Teaming
-> ### 2.1 Launch OAH-BeS-VM/OAH-BeS-Cluster
+> ### [1.2](https://github.com/Be-Secure/Be-Secure/wiki/1.Discover-phase#12-click-on-launch-to-show-cve-visualization) Click on Launch to show CVE visualization
+> ### [1.3](https://github.com/Be-Secure/Be-Secure/wiki/1.Discover-phase#13-display-cves-with-vulnerability-classifier) Display CVEs with Vulnerability classifier
+> ### [1.4](https://github.com/Be-Secure/Be-Secure/wiki/1.Discover-phase#14-list-besman-environments) List BeSman environments
+> ## [2.](https://github.com/Be-Secure/Be-Secure/wiki/2.Red-Teaming) Red Teaming
+> ### [2.1](https://github.com/Be-Secure/Be-Secure/wiki/2.Red-Teaming#21-launch-oah-bes-vmoah-bes-cluster) Launch OAH-BeS-VM/OAH-BeS-Cluster
 > ### 2.2 List BeSman environment
 > ### 2.3 Launches the selected environment (RT environment)
 > ### 2.4 List available playbooks
