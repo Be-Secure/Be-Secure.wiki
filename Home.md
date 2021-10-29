@@ -1,26 +1,26 @@
 Be-Secure Demo Work Flow:
 
-> 1. Discovery 
-> 1.1 Launch BeSLighthouse
-> 1.2 Click on Launch to show CVE visualization
-> 1.3 Display CVEs with Vulnerability classifier
-> 1.4 List BeSman environments
-> 2. Red Teaming
-> 2.1 Launch OAH-BeS-VM/OAH-BeS-Cluster
-> 2.2 List BeSman environment
-> 2.3 Launches the selected environment (RT environment)
-> 2.4 List available playbooks
-> 2.5 Create new RT playbook to demonstrate exploit
-> 2.6 Publish new RT playbook
-> 3. Blue Teaming
-> 3.1 Launch OAH-BeS-VM/OAH-BeS-Cluster
-> 3.2 List BeSman environment
-> 3.3 Launches the selected environment (BT environment)
-> 3.4 List available playbooks
-> 3.5 Execute playbook for the respective exploit
-> 3.6 Deploy the patched code
-> 3.7 Execute playbook once again for the respective exploit
-> 3.8 Update and publish new changes to BeS Environment Script
-> 4. Publish findings
-> 4.1 Publish changes to BeSLighthouse
-> 4.2 New environment & playbook details shown on BeSLighthouse
+> > 1. Discovery 
+> > 1.1 Launch BeSLighthouse
+> > 1.2 Click on Launch to show CVE visualization
+> > 1.3 Display CVEs with Vulnerability classifier
+> > 1.4 List BeSman environments
+> > 2. Red Teaming
+> > 2.1 Launch OAH-BeS-VM/OAH-BeS-Cluster
+> > 2.2 List BeSman environment
+> > 2.3 Launches the selected environment (RT environment)
+> > 2.4 List available playbooks
+> > 2.5 Create new RT playbook to demonstrate exploit
+> > 2.6 Publish new RT playbook
+> > 3. Blue Teaming
+> > 3.1 Launch OAH-BeS-VM/OAH-BeS-Cluster
+> > 3.2 List BeSman environment
+> > 3.3 Launches the selected environment (BT environment)
+> > 3.4 List available playbooks
+> > 3.5 Execute playbook for the respective exploit
+> > 3.6 Deploy the patched code
+> > 3.7 Execute playbook once again for the respective exploit
+> > 3.8 Update and publish new changes to BeS Environment Script
+> > 4. Publish findings
+> > 4.1 Publish changes to BeSLighthouse
+> > 4.2 New environment & playbook details shown on BeSLighthouse
