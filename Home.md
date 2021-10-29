@@ -1,5 +1,7 @@
 # Be-Secure Demo Work Flow:
 
+![demo flow](./demo_flow.png)
+
 > ## 1. Discovery 
 > ### 1.1 Launch BeSLighthouse
 > ### 1.2 Click on Launch to show CVE visualization
