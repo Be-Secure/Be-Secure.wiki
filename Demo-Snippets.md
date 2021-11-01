@@ -17,9 +17,9 @@ Page for updating the demo snippets
 |12   |List BeSman environment                                  |[Demo snippet 3.2 ](https://vimeo.com/641201263/972e0658bc) ||
 |13   |Launches the selected environment (BT environment)       |NA|Record pending|
 |14   |List available playbooks                                 |[Demo snippet 3.4](https://vimeo.com/641102881/12e1eec386)||
-|15   |Execute playbook for the respective exploit              |NA| Currently planning Upgrade<br><br>Record pending|
-|16   |Deploy the patched code                                  |NA||
-|17   |Execute playbook once again for the respective exploit   |NA||
+|15   |Execute playbook for the respective exploit              |NA|Record pending (Execute 'Remote code execution' steps)|
+|16   |Deploy the patched code                                  |NA|Currently planning Upgrade<br><br>Record pending|
+|17   |Execute playbook once again for the respective exploit   |NA|Record pending (Execute 'Remote code execution' steps)|
 |18   |Update and publish new changes to BeS Environment Script |NA||
 |19   |Publish changes to BeSlighthouse                         |NA||
 |20   |New environment & playbook details shown on BeSlighthouse|NA||
