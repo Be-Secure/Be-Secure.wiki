@@ -1,7 +1,7 @@
 Page for updating the demo snippets 
 
 
-|sl.no|Stage name                                               |Video snipp|Remarks/Suggestions     |
+|sl.no|Stage name                                               |Video snippet |Remarks/Suggestions     |
 |-----|---------------------------------------------------------|-----------|-----------|
 |1    |Launch BeSLighthouse                                     |[Demo snippet 1.1 - 1.2 ](https://vimeo.com/641090516/69d3d72d91)|Note: Currently video focused on Helm <br>Will take another with Drupal once the data committed|
 |2    |Click on Launch to show CVE visualization                |[Demo snippet 1.1 - 1.2  ](https://vimeo.com/641090516/69d3d72d91)           |Note: Currently video focused on Helm <br>Will take another with Drupal once the data committed|
@@ -17,7 +17,7 @@ Page for updating the demo snippets
 |12   |List BeSman environment                                  |[Demo snippet 3.2 ](https://vimeo.com/641201263/972e0658bc) ||
 |13   |Launches the selected environment (BT environment)       |NA|Record pending|
 |14   |List available playbooks                                 |[Demo snippet 3.4](https://vimeo.com/641102881/12e1eec386)||
-|15   |Execute playbook for the respective exploit              |NA| Currently planning Upgrade|
+|15   |Execute playbook for the respective exploit              |NA| Currently planning Upgrade<br><br>Record pending|
 |16   |Deploy the patched code                                  |NA||
 |17   |Execute playbook once again for the respective exploit   |NA||
 |18   |Update and publish new changes to BeS Environment Script |NA||
