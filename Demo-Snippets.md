@@ -2,8 +2,8 @@ Page for updating the demo snippets
 
 |sl.no|Stage name                                               |Video snippets|
 |-----|---------------------------------------------------------|--------------|
-|1    |Launch BeSLighthouse                                     |Not started|
-|2    |Click on Launch to show CVE visualization                |Not started|
+|1    |Launch BeSLighthouse                                     |https://vimeo.com/641090516/69d3d72d91|
+|2    |Click on Launch to show CVE visualization                |https://vimeo.com/641090516/69d3d72d91|
 |3    |Display CVEs with Vulnerability classifier               |Not started|
 |4    |List BeSman environments                                 |Not started|
 |5    |Launch OAH-BeS-VM/OAH-BeS-Cluster                        |Not started|
