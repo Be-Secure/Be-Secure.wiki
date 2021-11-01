@@ -1,24 +1,26 @@
 Page for updating the demo snippets 
 
-|sl.no|Stage name                                               |Video snippets|
-|-----|---------------------------------------------------------|--------------|
-|1    |Launch BeSLighthouse                                     |[Demo snippet 1.1 ](https://vimeo.com/641090516/69d3d72d91)|
-|2    |Click on Launch to show CVE visualization                |[Demo snippet 1.2 ](https://vimeo.com/641090516/69d3d72d91)|
-|3    |Display CVEs with Vulnerability classifier               |Not started|
-|4    |List BeSman environments                                 |Not started|
-|5    |Launch OAH-BeS-VM/OAH-BeS-Cluster                        |Not started|
-|6    |List BeSman environment                                  |Not started|
-|7    |Launches the selected environment (RT environment)       |Not started|
-|8    |List available playbooks                                 |Not started|
-|9    |Create new RT playbook to demonstrate exploit            |Not started|
-|10   |Publish new RT playbook                                  |Not started|
-|11   |Launch OAH-BeS-VM/OAH-BeS-Cluster                        |Not started|
-|12   |List BeSman environment                                  |Not started|
-|13   |Launches the selected environment (BT environment)       |Not started|
-|14   |List available playbooks                                 |Not started|
-|15   |Execute playbook for the respective exploit              |Not started|
-|16   |Deploy the patched code                                  |Not started|
-|17   |Execute playbook once again for the respective exploit   |Not started|
-|18   |Update and publish new changes to BeS Environment Script |Not started|
-|19   |Publish changes to BeSlighthouse                         |Not started|
-|20   |New environment & playbook details shown on BeSlighthouse|Not started|
+
+|sl.no|Stage name                                               |Wiki status                       |Video snipp|
+|-----|---------------------------------------------------------|----------------------------------|-----------|
+|1    |Launch BeSLighthouse                                     |Updated|[Demo snippet 1.1 ](https://vimeo.com/641090516/69d3d72d91)|
+|2    |Click on Launch to show CVE visualization                |Updated|[Demo snippet 1.2 ](https://vimeo.com/641090516/69d3d72d91)           |
+|3    |Display CVEs with Vulnerability classifier               |Updated|NA           |
+|4    |List BeSman environments                                 |Pending with suggested modifcation|NA           |
+|5    |Launch OAH-BeS-VM/OAH-BeS-Cluster                        |Pending with suggested modifcation|NA           |
+|6    |List BeSman environment                                  |Pending with suggested modifcation|NA           |
+|7    |Launches the selected environment (RT environment)       |Pending with suggested modifcation|NA           |
+|8    |List available playbooks                                 |Pending with suggested modifcation|[Demo snippet 2.4](https://vimeo.com/641101189/7c8fec1565)           |
+|9    |Create new RT playbook to demonstrate exploit            |Pending with suggested modifcation|NA|
+|10   |Publish new RT playbook                                  |Pending with suggested modifcation|NA|
+|11   |Launch OAH-BeS-VM/OAH-BeS-Cluster                        |NA                       |NA|
+|12   |List BeSman environment                                  |NA                       |NA|
+|13   |Launches the selected environment (BT environment)       |NA                       |NA|
+|14   |List available playbooks                                 |NA                       |[Demo snippet 3.4](https://vimeo.com/641102881/12e1eec386)|
+|15   |Execute playbook for the respective exploit              |NA                       |NA|
+|16   |Deploy the patched code                                  |NA                       |NA|
+|17   |Execute playbook once again for the respective exploit   |NA                       |NA|
+|18   |Update and publish new changes to BeS Environment Script |NA                       |NA|
+|19   |Publish changes to BeSlighthouse                         |NA                       |NA|
+|20   |New environment & playbook details shown on BeSlighthouse|NA                       |NA|
+
