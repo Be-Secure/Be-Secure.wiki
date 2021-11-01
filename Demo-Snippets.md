@@ -3,8 +3,8 @@ Page for updating the demo snippets
 
 |sl.no|Stage name                                               |Wiki status                       |Video snipp|
 |-----|---------------------------------------------------------|----------------------------------|-----------|
-|1    |Launch BeSLighthouse                                     |Updated|[Demo snippet 1.1 ](https://vimeo.com/641090516/69d3d72d91)|
-|2    |Click on Launch to show CVE visualization                |Updated|[Demo snippet 1.2 ](https://vimeo.com/641090516/69d3d72d91)           |
+|1    |Launch BeSLighthouse                                     |Updated|[Demo snippet 1.1 - 1.2 ](https://vimeo.com/641090516/69d3d72d91)|
+|2    |Click on Launch to show CVE visualization                |Updated|[Demo snippet 1.1 - 1.2  ](https://vimeo.com/641090516/69d3d72d91)           |
 |3    |Display CVEs with Vulnerability classifier               |Updated|NA           |
 |4    |List BeSman environments                                 |Pending with suggested modifcation|NA           |
 |5    |Launch OAH-BeS-VM/OAH-BeS-Cluster                        |Pending with suggested modifcation|NA           |
