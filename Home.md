@@ -1,6 +1,6 @@
 Welcome to the Be-Secure wiki!
 
-# Be-Secure Demo Work Flow:
+## Be-Secure Demo Work Flow:
 
 ![demo flow](./demo_flow.png)
 
