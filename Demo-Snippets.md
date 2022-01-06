@@ -1,7 +1,7 @@
 Page for updating the demo snippets 
 
 
-|sl.no|Stage name                                               |Video snippet |Remarks/Suggestions     |
+|SL.No|Stage name                                               |Video snippet |Remarks/Suggestions     |
 |-----|---------------------------------------------------------|-----------|-----------|
 |1    |Launch BeSLighthouse                                     |[Demo snippet 1.1 - 1.2 ](https://vimeo.com/641090516/69d3d72d91)|Note: Currently video focused on Helm <br>Will take another with Drupal once the data committed|
 |2    |Click on Launch to show CVE visualization                |[Demo snippet 1.1 - 1.2  ](https://vimeo.com/641090516/69d3d72d91)           |Note: Currently video focused on Helm <br>Will take another with Drupal once the data committed|
