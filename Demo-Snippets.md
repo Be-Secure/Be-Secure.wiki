@@ -5,8 +5,8 @@ Page for updating the demo snippets
 |-----|---------------------------------------------------------|-----------|-----------|
 |1    |Launch BeSLighthouse                                     |[Demo snippet 1.1 - 1.2 ](https://vimeo.com/641090516/69d3d72d91)|Note: Currently video focused on Helm <br>Will take another with Drupal once the data committed|
 |2    |Click on Launch to show CVE visualization                |[Demo snippet 1.1 - 1.2  ](https://vimeo.com/641090516/69d3d72d91)           |Note: Currently video focused on Helm <br>Will take another with Drupal once the data committed|
-|3    |Display CVEs with Vulnerability classifier               |NA           ||
-|4    |List BeSman environments [UI]                            |NA           | Fixing some UI conflicts|
+|3    |Display CVEs with Vulnerability classifier               |NA           |Code working fine, video record pending|
+|4    |List BeSman environments [UI]                            |NA           |Fixing some UI conflicts (div get conflicted while setting new content) |
 |5    |Launch OAH-BeS-VM/OAH-BeS-Cluster                        |[Demo snippet 2.1](https://vimeo.com/641210806/9aefc2c0f8)           ||
 |6    |List BeSman environment                                  |[Demo snippet 2.2 ](https://vimeo.com/641201263/972e0658bc)           ||
 |7    |Launches the selected environment (RT environment)       |NA           |Record pending|
