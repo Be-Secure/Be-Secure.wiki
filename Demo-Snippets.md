@@ -9,7 +9,7 @@ Page for updating the demo snippets
 |4    |List BeSman environments [UI]                            |NA           |Fixing some UI conflicts (div get conflicted while setting new content) |
 |5    |Launch OAH-BeS-VM/OAH-BeS-Cluster                        |[Demo snippet 2.1](https://vimeo.com/641210806/9aefc2c0f8)           ||
 |6    |List BeSman environment                                  |[Demo snippet 2.2 ](https://vimeo.com/641201263/972e0658bc)           ||
-|7    |Launches the selected environment (RT environment)       |NA           |Record pending|
+|7    |Launches the selected environment (RT environment)       |[demo snippet 2.3 ](https://vimeo.com/672398043/5ecc9d4171)           |sample demo available|
 |8    |List available playbooks                                 |[Demo snippet 2.4](https://vimeo.com/663218890/d4fb52e57f)  [pull command](https://vimeo.com/665518003/de7836f426)         |Will edit this part to list a dummy environment. <br> The Drupal playbook will be created and <br> added in next step. Added recording for pull command.|
 |9    |Create new RT playbook to demonstrate exploit            | https://vimeo.com/663248540/683ed36e92| Content -'remote code execution' exploitation <br> steps writing to a text file <br><br>Uploaded for sample playbook|
 |10   |Publish new RT playbook                                  |https://vimeo.com/663216304/c00911ec73| Content -  User raising a pull request to 'besecure-ce-playbook-repo' <br><br> Record pending <br><br>**Note:**<br> Will codify this part later, <br>'gh cli tool' seems not user friendly here|
