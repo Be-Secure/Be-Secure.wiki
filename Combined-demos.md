@@ -5,4 +5,4 @@
 [Red team](https://vimeo.com/675294215)
 
 ## Blue Team
-[Blue team]https://vimeo.com/676341719
+[Blue team](https://vimeo.com/676341719)
