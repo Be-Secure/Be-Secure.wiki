@@ -8,7 +8,7 @@
 [Blue team](https://vimeo.com/676341719)
 
 ## Be-Secure Demo Flow [Draft]
-[Be-Secure Demo Flow](https://vimeo.com/manage/videos/683381818)
+[Be-Secure Demo Flow](https://vimeo.com/683381818)
 
 ###  Requested changes:
 
