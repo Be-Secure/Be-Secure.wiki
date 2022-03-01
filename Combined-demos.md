@@ -8,14 +8,14 @@
 [Blue team](https://vimeo.com/676341719)
 
 ## Be-Secure Demo Flow [Draft]
-[Be-Secure Demo Flow](https://vimeo.com/681801245)
+[Be-Secure Demo Flow](https://vimeo.com/manage/videos/683381818)
 
 ###  Requested changes:
 
-* Update the tech stack count (discovery phase)
-* Editing config file can be removed(red/blue teaming)
-* Remove @1.42-1.52 (RT)
+* ~~Update the tech stack count (discovery phase)~~
+* ~~Editing config file can be removed(red/blue teaming)~~
+* ~~Remove @1.42-1.52 (installing playbooks)~~
 * Copy from notepad to Jupyter note initially (@2.25)
 * Playbook name missing version number
-* Dummy playbook needed (BT)
-* At the end, just a summary on what we done for Drupal fix (max 4-5 bullet points)
+* ~~Dummy playbook needed (BT)~~
+* ~~At the end, just a summary on what we done for Drupal fix (max 4-5 bullet points)~~
