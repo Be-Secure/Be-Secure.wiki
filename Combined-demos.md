@@ -15,7 +15,7 @@
 * ~~Update the tech stack count (discovery phase)~~
 * ~~Editing config file can be removed(red/blue teaming)~~
 * ~~Remove @1.42-1.52 (installing playbooks)~~
-* Copy from notepad to Jupyter note initially (@2.25)
+* Copy from notepad to Jupyter note initially (@2.25)  OR ~~an alternative method (eg. show casing the step from scratch before creating playbook)~~
 * Playbook name missing version number
 * ~~Dummy playbook needed (BT)~~
 * ~~At the end, just a summary on what we done for Drupal fix (max 4-5 bullet points)~~
